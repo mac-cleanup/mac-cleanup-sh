@@ -2,6 +2,15 @@
 
 ### A cleanup script for macOS
 
+> [!IMPORTANT]
+> This shell script is **deprecated** and only receives occasional fixes.
+> It has been rewritten in Python as **[mac-cleanup-py](https://github.com/mac-cleanup/mac-cleanup-py)**,
+> which offers a module system, a more accurate `--dry-run` and progress bars.
+>
+> ```bash
+> brew install mac-cleanup-py   # or: pip3 install mac-cleanup
+> ```
+
 </br>
 
 <details>
